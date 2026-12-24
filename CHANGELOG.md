@@ -2,6 +2,24 @@
 
 All notable changes to RigMeter are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.1.1 – 2026-12-24
+
+First fixes after running on real hardware.
+
+### Changed
+- Themes now use a pure black background, neutral dark cards and brighter secondary text, so the screen stays readable from the side and in a lit room. Dark tinted colors showed up as a purple glow on the panel.
+- Small labels are drawn in bold and are slightly larger.
+- Built-in layouts and themes that you have not edited are updated automatically with the program. Edited ones are left alone.
+
+### Added
+- A notice when the program runs without administrator rights, with a restart button, and an option to always start with them.
+- A diagnostics report in the Sensors section: every sensor the program can see on the PC plus the recent log, ready to copy or save.
+
+### Fixed
+- Disk temperature could show a fixed threshold value (for example 70°) instead of the current temperature.
+- Without administrator rights CPU power and clock were shown as 0 instead of "no data".
+- A GPU without a memory temperature sensor no longer shows an empty VRAM thermometer.
+
 ## 0.1.0 – 2026-12-24
 
 First release.

@@ -8,7 +8,7 @@ It is built for the small USB-C displays sold as TURZX or Turing Smart Screen. R
 
 ## Download
 
-**[Download RigMeter-Setup.exe](https://github.com/1rishf/RigMeter-releases/raw/main/download/RigMeter-Setup.exe)** (version 0.1.0, about 21 MB)
+**[Download RigMeter-Setup.exe](https://github.com/1rishf/RigMeter-releases/raw/main/download/RigMeter-Setup.exe)** (about 21 MB; the current version is listed in [latest.json](latest.json))
 
 1. Close the vendor display software and disable the display in AIDA64 if you use it.
 2. Run the installer and pick a folder.
