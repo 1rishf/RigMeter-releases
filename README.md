@@ -8,13 +8,13 @@ It is built for the small USB-C displays sold as TURZX or Turing Smart Screen. R
 
 ## Download
 
-Get the installer from the [latest release](https://github.com/1rishf/RigMeter-releases/releases): `RigMeter-Setup.exe`.
+**[Download RigMeter-Setup.exe](https://github.com/1rishf/RigMeter-releases/raw/main/download/RigMeter-Setup.exe)** (version 0.1.0, about 21 MB)
 
 1. Close the vendor display software and disable the display in AIDA64 if you use it.
 2. Run the installer and pick a folder.
 3. Start RigMeter. The settings window opens and the icon appears in the tray.
 
-The installer is not code-signed, so Windows SmartScreen will warn about an unknown publisher: choose **More info → Run anyway**. Each release lists the SHA-256 checksum of the installer.
+The installer is not code-signed, so Windows SmartScreen will warn about an unknown publisher: choose **More info → Run anyway**. The current version and the SHA-256 checksum of the installer are in [latest.json](latest.json).
 
 ## What it shows
 
