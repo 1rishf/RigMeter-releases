@@ -1,8 +1,8 @@
 {
-  "version": "0.1.1",
+  "version": "0.2.0",
   "date": "2026-12-24",
   "url": "https://github.com/1rishf/RigMeter-releases/raw/main/download/RigMeter-Setup.exe",
-  "sha256": "f4ad8e74d50ed51f976b8ce835b98224f478d7364177d8966d3260076632d662",
-  "size": 20901574,
-  "notes": "High-contrast themes, administrator rights notice, diagnostics report, sensor fixes."
+  "sha256": "4577d7408903d316c7155406906c142120f412be8420e1794343cf09942d9fa4",
+  "size": 20921000,
+  "notes": "Languages (English, Russian, Ukrainian), snapping and Align in the layout editor, row reordering, memory totals, English date and weather on the display."
 }

@@ -2,6 +2,22 @@
 
 All notable changes to RigMeter are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.2.0 – 2026-12-24
+
+Layout editor, languages and readability, based on the first feedback.
+
+### Added
+- The app follows the Windows language: English, Russian and Ukrainian. It can also be chosen by hand in the App section. The installer picks its language the same way.
+- Snapping in the layout editor: a block being moved or resized sticks to the edges of other blocks, to equal gaps and to the screen margins, with guide lines. Hold Alt to turn it off.
+- An Align button that lines up nearly matching block edges and makes the gaps equal, and an optional grid over the preview.
+- Rows inside a block can be reordered by dragging or with Alt+Up / Alt+Down.
+- Memory and video memory show the total next to the used amount, for example "15.1 / 32 GB". The total comes from the system or from the Maximum field.
+
+### Changed
+- All text on the display is now in English, including the date and the weather.
+- In a narrow or tall CPU/GPU block the rows move below the main readings, so blocks can be made vertical on a horizontal display. An arc block does the same with its rows.
+- The load ring is larger and its number is close in size to the temperature number.
+
 ## 0.1.1 – 2026-12-24
 
 First fixes after running on real hardware.

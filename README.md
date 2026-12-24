@@ -39,6 +39,7 @@ Both are plain JSON files, and the settings window edits them live: drag blocks 
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
+- The app is available in **English, Russian and Ukrainian** and follows the Windows language. Text on the display itself is always English.
 - A 3.5" USB display of the TURZX / Turing Smart Screen family that shows up as a COM port.
 - For CPU, disk and motherboard temperatures: administrator rights and the PawnIO driver (`winget install PawnIO`), or AIDA64 with shared memory enabled. GPU data, memory, network and CPU load work without them.
 - For FPS: administrator rights.
