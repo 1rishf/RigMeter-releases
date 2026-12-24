@@ -24,6 +24,7 @@ The installer is not code-signed, so Windows SmartScreen will warn about an unkn
 - **Disks** with their type (NVMe, SSD, HDD), memory and motherboard temperatures.
 - **Network** speed, with the connection type (LAN or Wi-Fi) detected automatically.
 - **Clock, date and current weather** (Open-Meteo, no account needed).
+- **Power outage countdown for Ukraine**: time until the next scheduled power cut or until power returns, for your region and queue.
 
 ## Layouts and themes
 
@@ -52,7 +53,7 @@ This is an early version. The display output, layouts and settings window are co
 
 ## Third-party components
 
-RigMeter bundles Python, Pillow, NumPy, psutil, pyserial, pystray, pythonnet, LibreHardwareMonitor (MPL 2.0), Intel PresentMon (MIT) and fonts under the SIL Open Font License. Weather data comes from Open-Meteo (CC BY 4.0).
+RigMeter bundles Python, Pillow, NumPy, psutil, pyserial, pystray, pythonnet, LibreHardwareMonitor (MPL 2.0), Intel PresentMon (MIT) and fonts under the SIL Open Font License. Weather data comes from Open-Meteo (CC BY 4.0). Outage schedules come from the open outage-data-ua project (MIT), an unofficial copy of the schedules published by DTEK; queue lookup by address uses the public Yasno service.
 
 ## Changes
 
