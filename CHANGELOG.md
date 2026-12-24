@@ -11,6 +11,7 @@ All notable changes to RigMeter are listed here. Versions follow [Semantic Versi
 - Colors of a single block: main color, card, text, labels, gauge and temperature colors can be set for one block without touching the theme.
 - Bars under the rows of a CPU/GPU block, and a "large numbers only" style.
 - RigMeter.exe in the program folder to start the app by hand; shortcuts now point to it.
+- The layout editor snaps blocks to the center of the screen and to the centers of other blocks, with dashed center lines while a block is being moved.
 
 ### Changed
 - Memory and video memory show "used / total" in block rows and lists as well.
@@ -18,6 +19,9 @@ All notable changes to RigMeter are listed here. Versions follow [Semantic Versi
 
 ### Fixed
 - The settings window showed a generic globe icon instead of the app icon.
+- Exiting from the tray now closes the settings window as well.
+- Clicking the tray icon several times no longer opens several settings windows; the existing one comes to the front.
+- Folders opened from the app appear in front of the settings window, and a folder that is already open is brought forward instead of being opened again.
 
 ## 0.2.0 – 2026-12-24
 

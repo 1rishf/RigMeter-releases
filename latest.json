@@ -2,7 +2,7 @@
   "version": "0.2.1",
   "date": "2026-12-24",
   "url": "https://github.com/1rishf/RigMeter-releases/raw/main/download/RigMeter-Setup.exe",
-  "sha256": "630c8a057a3f4b92701124204a76dc1d5511392ba76d637f8cc4f1aa65faeed5",
-  "size": 21000580,
+  "sha256": "3a338ea7da867719df2e7ed1d80afdb29529618ce34e04193aaab12d9ac5c2f7",
+  "size": 21001442,
   "notes": "Power outage countdown for Ukraine, combined time/date/weather block, per-block colors, bars under rows, RigMeter.exe launcher."
 }
